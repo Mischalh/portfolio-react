@@ -27,7 +27,7 @@ export const projects = [
     year: '2026',
     tools: ['React', 'Node.js', 'Express', 'OpenAI API', 'Fetch', 'Render'],
     liveUrl: 'https://pollygot-react.onrender.com/',
-    images: ['pollyglot-1.jpg', 'pollyglot-2.jpg'],
+    images: [`pollyglot-1.jpg`, `pollyglot-2.jpg`],
   },
   {
     slug: 'twimba',
