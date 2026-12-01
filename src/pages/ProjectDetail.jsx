@@ -105,11 +105,6 @@ export default function ProjectDetail() {
           <div className="container stack">
             <SectionLabel>Beelden</SectionLabel>
             <div className="gallery">
-<<<<<<< HEAD
-              {gallery.map((file, index) => (
-                <figure key={file} className="card media-frame">
-                  <img src={imagePath(file)} alt={`${title}, afbeelding ${index ++}`} loading="lazy" />
-=======
               {images.map((file, index) => (
                 <figure key={file} className="card gallery__item">
                   <img
@@ -117,7 +112,6 @@ export default function ProjectDetail() {
                     alt={`${title}, afbeelding ${index + 1}`}
                     loading={index === 0 ? 'eager' : 'lazy'}
                   />
->>>>>>> d022dc677465c99fab0364f970ed8a7081476efa
                 </figure>
               ))}
             </div>
