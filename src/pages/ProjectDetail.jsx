@@ -110,7 +110,7 @@ export default function ProjectDetail() {
             <div className="gallery">
               {gallery.map((file, index) => (
                 <figure key={file} className="card media-frame">
-                  <img src={imagePath(file)} alt={`${title}, afbeelding ${index + 2}`} loading="lazy" />
+                  <img src={imagePath(file)} alt={`${title}, afbeelding ${index ++}`} loading="lazy" />
                 </figure>
               ))}
             </div>
