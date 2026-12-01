@@ -877,9 +877,21 @@ main > .section:last-child {
 }
 
 .gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
-  gap: 40px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.gallery__item {
+  margin: 0;
+  overflow: hidden;
+  background: var(--tint);
+}
+
+.gallery__item img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 /* Over mij */
