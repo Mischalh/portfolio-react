@@ -65,7 +65,7 @@ export const projects = [
     year: '2026',
     tools: ['JavaScript', 'API', 'Fetch', 'Async/await'],
     liveUrl: 'https://rad-gumption-059b37.netlify.app/',
-    images: ['moviefinder-1.jpg', 'moviefinder-2.jpg'],
+    images: ['moviefinder-1.jpg', 'moviefinder-2.jpg', 'moviefinder-3.jpg', 'moviefinder-4.jpg'],
     featured: true,
   },
   {
@@ -84,7 +84,7 @@ export const projects = [
     year: '2026',
     tools: ['React', 'Hooks', 'API'],
     liveUrl: 'https://soft-pastelito-7e1761.netlify.app/',
-    images: ['quizzical-1.jpg', 'quizzical-2.jpg'],
+    images: ['quizzical-1.jpg', 'quizzical-2.jpg', 'quizzical-3.jpg'],
     featured: true,
   },
   {

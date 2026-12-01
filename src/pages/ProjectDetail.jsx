@@ -19,7 +19,6 @@ export default function ProjectDetail() {
 
   const { title, subtitle, source, role, year, overview, challenge, solution, tools, liveUrl, images, steps } =
     project;
-  const [cover, ...gallery] = images;
   const next = getNextProject(slug);
   const meta = [
     ['Rol', role],
@@ -48,9 +47,6 @@ export default function ProjectDetail() {
               </div>
             ))}
           </dl>
-          <figure className="card media-frame media-frame--cover">
-            <img src={imagePath(cover)} alt={`Screenshot van ${title}`} />
-          </figure>
         </div>
       </section>
 
@@ -103,14 +99,25 @@ export default function ProjectDetail() {
         </section>
       )}
 
-      {gallery.length > 0 && (
+      {/* Alle beelden onder elkaar, groot, vanaf afbeelding 1. */}
+      {images.length > 0 && (
         <section className="section section--flush-top">
           <div className="container stack">
             <SectionLabel>Beelden</SectionLabel>
             <div className="gallery">
+<<<<<<< HEAD
               {gallery.map((file, index) => (
                 <figure key={file} className="card media-frame">
                   <img src={imagePath(file)} alt={`${title}, afbeelding ${index ++}`} loading="lazy" />
+=======
+              {images.map((file, index) => (
+                <figure key={file} className="card gallery__item">
+                  <img
+                    src={imagePath(file)}
+                    alt={`${title}, afbeelding ${index + 1}`}
+                    loading={index === 0 ? 'eager' : 'lazy'}
+                  />
+>>>>>>> d022dc677465c99fab0364f970ed8a7081476efa
                 </figure>
               ))}
             </div>
